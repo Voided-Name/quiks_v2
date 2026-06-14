@@ -1,0 +1,6 @@
+>>> x
+6
+>>> [x].mean
+2
+>>> [x].mode
+no mode

@@ -1,0 +1,114 @@
+void quiks_header
+void help
+void clear_screen
+bool is_classic_operator
+bool is_a_z
+bool is_valid_operator
+string is_buffer_valid_func
+void enter_to_continue
+---        clear_screen();
+string remove_spaces
+string remove_trailing_zeros
+string encrypt
+string decrypt
+string get_password
+---    name = encrypt(name);
+---            enter_to_continue();
+vector<vector<string>> get_dir_files_names
+vector<string> scan_users
+vector<string> scan_files
+---    users = scan_users();
+---        clear_screen();
+---        enter_to_continue();
+---    pw_file << encrypt(name) << ";" << encrypt(password) << endl;
+---    enter_to_continue();
+---    users = scan_users();
+---            enter_to_continue();
+---            clear_screen();
+---    if (encrypt(password) != get_password(name))
+---        enter_to_continue();
+---    enter_to_continue();
+---    clear_screen();
+---            dataset_name = remove_spaces(dataset_name);
+---                data_value_str = remove_spaces(data_value_str);
+---            variables.insert({remove_spaces(variable_name), remove_spaces(variable_value)});
+---        enter_to_continue();
+---        enter_to_continue();
+---    clear_screen();
+---        clear_screen();
+---        enter_to_continue();
+---        enter_to_continue();
+---    clear_screen();
+---        clear_screen();
+---        if (is_a_z(var_buffer[x]))
+---            while (is_a_z(var_buffer[x]))
+---        enter_to_continue();
+---        enter_to_continue();
+---        enter_to_continue();
+---            enter_to_continue();
+---            enter_to_continue();
+---            enter_to_continue();
+---            enter_to_continue();
+---    clear_screen();
+---        clear_screen();
+---        quiks_header();
+---    enter_to_continue();
+---    clear_screen();
+---        quiks_header();
+---        clear_screen();
+---    inpt = remove_spaces(inpt);
+---        else if (is_classic_operator(inpt[x]))
+---            while (is_classic_operator(inpt[++x]))
+---        else if (is_a_z(inpt[x]))
+---            while (is_a_z(inpt[++x]))
+---            while (is_a_z(inpt[++x]))
+---                    while (is_a_z(inpt[x]))
+---                    while (is_a_z(inpt[x]))
+---                        while (is_a_z(inpt[x]))
+---            valid_func = is_buffer_valid_func(buffer);
+---        if (!is_valid_operator(entry.val))
+---    clear_screen();
+---            cout << "Type help() to view the documentation\n";
+---        else if (inpt_stream == "help()")
+---            help();
+---                clear_screen();
+---                oupt_stream = remove_trailing_zeros(oupt_stream);
+---        quiks_header();
+---        clear_screen();
+---        enter_to_continue();
+---        enter_to_continue();
+---        if (username_en == encrypt(username))
+---            buffer = username_en + ";" + encrypt(new_password);
+---    enter_to_continue();
+---        if (username_en == encrypt(old))
+---            buffer = encrypt(new_username) + ";" + password_en;
+---    enter_to_continue();
+---        if (username_en == encrypt(username))
+---    enter_to_continue();
+---    vector<string> users = scan_users();
+---            if (encrypt(password.password) == get_password(username))
+---        clear_screen();
+---    filenames = scan_files(username);
+---    vector<vector<string>> dir_files = get_dir_files_names(filenames);
+---            clear_screen();
+---                enter_to_continue();
+---                enter_to_continue();
+---            filenames = scan_files(username);
+---            dir_files = get_dir_files_names(filenames);
+---                enter_to_continue();
+---                enter_to_continue();
+---            filenames = scan_files(username);
+---            dir_files = get_dir_files_names(filenames);
+---                filenames = scan_files(username);
+---                dir_files = get_dir_files_names(filenames);
+---            filenames = scan_files(username);
+---            dir_files = get_dir_files_names(filenames);
+---        clear_screen();
+---        quiks_header();
+---                clear_screen();
+---                clear_screen();
+---        clear_screen();
+---        quiks_header();
+---                clear_screen();
+---                clear_screen();
+---        clear_screen();

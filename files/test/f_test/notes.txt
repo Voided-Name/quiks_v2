@@ -1,0 +1,2 @@
+[x].view
+[y].view

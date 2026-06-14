@@ -1,0 +1,2 @@
+acceleration=9.8
+p=sqrt(pow(a,2)+pow(b,2))
